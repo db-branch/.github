@@ -25,7 +25,7 @@ db-branch is in Beta: APIs and command-line details may still change before 1.0.
 
 ## Free and paid
 
-The core is free and open source. History, diff (beta), user accounts and roles, single sign-on and the audit log are paid modules, sold as the Lite, Team and Business plans. See the [plans](https://db-branch.com/plans/).
+The core is free and open source. History, user accounts and roles, single sign-on, fsx storage and the audit log are paid modules. Free covers up to 5 people without a key, Team up to 20 people, and Business has no limit and adds the audit log. No plan limits the number of nodes. See the [plans](https://db-branch.com/plans/).
 
 ## Contact
 

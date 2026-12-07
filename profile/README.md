@@ -1,9 +1,5 @@
 <h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
-    <img alt="db-branch" src="assets/logo-light.svg" height="56">
-  </picture>
+  <img alt="db-branch" src="assets/logo-banner.svg" height="64">
 </h1>
 
 **Instant database branches for MySQL and PostgreSQL, built on ZFS clones.**

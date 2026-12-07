@@ -1,4 +1,6 @@
-# DB Branch
+<h1>
+  <img alt="db-branch" src="assets/logo-banner.svg" height="64">
+</h1>
 
 **Instant database branches for MySQL and PostgreSQL, built on ZFS clones.**
 
